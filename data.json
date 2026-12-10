@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "city": "Hyderabad, India",
+    "center_lat": 17.3850,
+    "center_lon": 78.4867,
+    "simulation_notice": "Synthetic hackathon demonstration data. Not verified real-world telemetry."
+  },
+  "nodes": [
+    {
+      "id": "W01",
+      "name": "Uppal Central Relief Hub",
+      "type": "warehouse",
+      "lat": 17.4065,
+      "lon": 78.5591,
+      "zone": "East Musi Corridor",
+      "population_affected": 0,
+      "vulnerability": 0.20
+    },
+    {
+      "id": "W02",
+      "name": "Gachibowli Medical Depot",
+      "type": "warehouse",
+      "lat": 17.4401,
+      "lon": 78.3489,
+      "zone": "West IT Corridor",
+      "population_affected": 0,
+      "vulnerability": 0.15
+    },
+    {
+      "id": "W03",
+      "name": "Shamshabad South Logistics Center",
+      "type": "warehouse",
+      "lat": 17.2603,
+      "lon": 78.4294,
+      "zone": "South Outer Ring",
+      "population_affected": 0,
+      "vulnerability": 0.25
+    },
+    {
+      "id": "H01",
+      "name": "Osmania General Hospital",
+      "type": "hospital",
+      "lat": 17.3753,
+      "lon": 78.4744,
+      "zone": "Central Musi Basin",
+      "population_affected": 1200,
+      "vulnerability": 0.95
+    },
+    {
+      "id": "H02",
+      "name": "Gandhi Medical Hospital",
+      "type": "hospital",
+      "lat": 17.4244,
+      "lon": 78.5030,
+      "zone": "Secunderabad Zone",
+      "population_affected": 850,
+      "vulnerability": 0.85
+    },
+    {
+      "id": "S01",
+      "name": "Amberpet Musi Relief Shelter",
+      "type": "shelter",
+      "lat": 17.3920,
+      "lon": 78.5160,
+      "zone": "Central Musi Basin",
+      "population_affected": 650,
+      "vulnerability": 0.80
+    },
+    {
+      "id": "S02",
+      "name": "Khairatabad Hussain Sagar Camp",
+      "type": "shelter",
+      "lat": 17.4126,
+      "lon": 78.4590,
+      "zone": "Lakefront Zone",
+      "population_affected": 500,
+      "vulnerability": 0.72
+    },
+    {
+      "id": "S03",
+      "name": "Charminar Old City Shelter",
+      "type": "shelter",
+      "lat": 17.3616,
+      "lon": 78.4747,
+      "zone": "Old City Zone",
+      "population_affected": 780,
+      "vulnerability": 0.88
+    },
+    {
+      "id": "J01",
+      "name": "LB Nagar Corridor Junction",
+      "type": "junction",
+      "lat": 17.3457,
+      "lon": 78.5522,
+      "zone": "South-East Zone",
+      "population_affected": 200,
+      "vulnerability": 0.45
+    },
+    {
+      "id": "J02",
+      "name": "Madhapur Ridge Outpost",
+      "type": "shelter",
+      "lat": 17.4436,
+      "lon": 78.3915,
+      "zone": "North-West Ridge",
+      "population_affected": 320,
+      "vulnerability": 0.55
+    }
+  ],
+  "roads": [
+    {
+      "id": "R01",
+      "name": "Uppal-Amberpet Main Road",
+      "from_node": "W01",
+      "to_node": "S01",
+      "distance_km": 5.2,
+      "base_time_min": 11,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R02",
+      "name": "Amberpet-Osmania Musi Causeway",
+      "from_node": "S01",
+      "to_node": "H01",
+      "distance_km": 4.8,
+      "base_time_min": 10,
+      "blocked": false,
+      "flood_risk": "Moderate",
+      "is_main_road": true
+    },
+    {
+      "id": "R03",
+      "name": "Uppal-Secunderabad Ring Road",
+      "from_node": "W01",
+      "to_node": "H02",
+      "distance_km": 7.0,
+      "base_time_min": 15,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R04",
+      "name": "Secunderabad-Amberpet Link",
+      "from_node": "H02",
+      "to_node": "S01",
+      "distance_km": 4.2,
+      "base_time_min": 9,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R05",
+      "name": "Tank Bund Bypass",
+      "from_node": "H02",
+      "to_node": "S02",
+      "distance_km": 5.1,
+      "base_time_min": 11,
+      "blocked": false,
+      "flood_risk": "Moderate",
+      "is_main_road": false
+    },
+    {
+      "id": "R06",
+      "name": "Khairatabad-Afzal Gunj Corridor",
+      "from_node": "S02",
+      "to_node": "H01",
+      "distance_km": 4.6,
+      "base_time_min": 10,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R07",
+      "name": "Inner Ring Road East",
+      "from_node": "W01",
+      "to_node": "J01",
+      "distance_km": 6.8,
+      "base_time_min": 14,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R08",
+      "name": "LB Nagar-Amberpet Road",
+      "from_node": "J01",
+      "to_node": "S01",
+      "distance_km": 6.2,
+      "base_time_min": 13,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R09",
+      "name": "Santosh Nagar-Charminar Road",
+      "from_node": "J01",
+      "to_node": "S03",
+      "distance_km": 8.5,
+      "base_time_min": 18,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R10",
+      "name": "Charminar-Osmania Link",
+      "from_node": "S03",
+      "to_node": "H01",
+      "distance_km": 1.9,
+      "base_time_min": 5,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R11",
+      "name": "Outer Ring South-East",
+      "from_node": "W03",
+      "to_node": "J01",
+      "distance_km": 15.5,
+      "base_time_min": 24,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R12",
+      "name": "Shamshabad-Charminar Highway",
+      "from_node": "W03",
+      "to_node": "S03",
+      "distance_km": 16.8,
+      "base_time_min": 28,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R13",
+      "name": "Gachibowli-Khairatabad Expressway",
+      "from_node": "W02",
+      "to_node": "S02",
+      "distance_km": 12.8,
+      "base_time_min": 22,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R14",
+      "name": "HITEC-Madhapur Link",
+      "from_node": "W02",
+      "to_node": "J02",
+      "distance_km": 3.4,
+      "base_time_min": 8,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    },
+    {
+      "id": "R15",
+      "name": "Jubilee Hills-Khairatabad Road",
+      "from_node": "J02",
+      "to_node": "S02",
+      "distance_km": 7.9,
+      "base_time_min": 17,
+      "blocked": false,
+      "flood_risk": "Low",
+      "is_main_road": false
+    }
+  ],
+  "warehouses": [
+    {
+      "id": "W01",
+      "name": "Uppal Central Relief Hub",
+      "location": "Uppal, East Hyderabad",
+      "node_id": "W01",
+      "inventory": {
+        "food_packets": 600,
+        "water_bottles": 1200,
+        "medical_kits": 220,
+        "blankets": 300,
+        "rescue_equipment": 45
+      },
+      "reserved": {
+        "food_packets": 0,
+        "water_bottles": 0,
+        "medical_kits": 0,
+        "blankets": 0,
+        "rescue_equipment": 0
+      },
+      "low_stock_threshold": 50
+    },
+    {
+      "id": "W02",
+      "name": "Gachibowli Medical Depot",
+      "location": "Gachibowli, West Hyderabad",
+      "node_id": "W02",
+      "inventory": {
+        "food_packets": 350,
+        "water_bottles": 800,
+        "medical_kits": 350,
+        "blankets": 180,
+        "rescue_equipment": 60
+      },
+      "reserved": {
+        "food_packets": 0,
+        "water_bottles": 0,
+        "medical_kits": 0,
+        "blankets": 0,
+        "rescue_equipment": 0
+      },
+      "low_stock_threshold": 50
+    },
+    {
+      "id": "W03",
+      "name": "Shamshabad South Logistics Center",
+      "location": "Shamshabad, South Hyderabad",
+      "node_id": "W03",
+      "inventory": {
+        "food_packets": 900,
+        "water_bottles": 1500,
+        "medical_kits": 140,
+        "blankets": 450,
+        "rescue_equipment": 75
+      },
+      "reserved": {
+        "food_packets": 0,
+        "water_bottles": 0,
+        "medical_kits": 0,
+        "blankets": 0,
+        "rescue_equipment": 0
+      },
+      "low_stock_threshold": 50
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "V01",
+      "name": "Rescue Ambulance Alpha",
+      "type": "Ambulance",
+      "current_node": "W01",
+      "lat": 17.4065,
+      "lon": 78.5591,
+      "max_capacity": 450,
+      "available_capacity": 450,
+      "status": "Available",
+      "assigned_order_id": null,
+      "speed_kmph": 48,
+      "eta_minutes": 0
+    },
+    {
+      "id": "V02",
+      "name": "Heavy Supply Truck 02",
+      "type": "Supply Truck",
+      "current_node": "W01",
+      "lat": 17.4065,
+      "lon": 78.5591,
+      "max_capacity": 1200,
+      "available_capacity": 1200,
+      "status": "Available",
+      "assigned_order_id": null,
+      "speed_kmph": 35,
+      "eta_minutes": 0
+    },
+    {
+      "id": "V03",
+      "name": "Rapid Rescue Van 03",
+      "type": "Rescue Van",
+      "current_node": "W02",
+      "lat": 17.4401,
+      "lon": 78.3489,
+      "max_capacity": 650,
+      "available_capacity": 650,
+      "status": "Available",
+      "assigned_order_id": null,
+      "speed_kmph": 42,
+      "eta_minutes": 0
+    },
+    {
+      "id": "V04",
+      "name": "Utility Relief Carrier 04",
+      "type": "Utility Vehicle",
+      "current_node": "W03",
+      "lat": 17.2603,
+      "lon": 78.4294,
+      "max_capacity": 850,
+      "available_capacity": 850,
+      "status": "Available",
+      "assigned_order_id": null,
+      "speed_kmph": 38,
+      "eta_minutes": 0
+    },
+    {
+      "id": "V05",
+      "name": "Medical Response Van 05",
+      "type": "Ambulance",
+      "current_node": "H02",
+      "lat": 17.4244,
+      "lon": 78.5030,
+      "max_capacity": 500,
+      "available_capacity": 500,
+      "status": "Available",
+      "assigned_order_id": null,
+      "speed_kmph": 45,
+      "eta_minutes": 0
+    }
+  ],
+  "weather_zones": [
+    {
+      "zone": "Central Musi Basin",
+      "center_node": "H01",
+      "radius_m": 2600,
+      "rainfall_mm_hr": 52.0,
+      "wind_kmph": 42.0,
+      "risk_level": "High",
+      "disaster_type": "Flood",
+      "active": true
+    },
+    {
+      "zone": "Lakefront Zone",
+      "center_node": "S02",
+      "radius_m": 2000,
+      "rainfall_mm_hr": 28.0,
+      "wind_kmph": 30.0,
+      "risk_level": "Moderate",
+      "disaster_type": "Heavy Rain",
+      "active": true
+    },
+    {
+      "zone": "Old City Zone",
+      "center_node": "S03",
+      "radius_m": 1800,
+      "rainfall_mm_hr": 38.0,
+      "wind_kmph": 34.0,
+      "risk_level": "Moderate",
+      "disaster_type": "Urban Flooding",
+      "active": true
+    },
+    {
+      "zone": "East Musi Corridor",
+      "center_node": "W01",
+      "radius_m": 1500,
+      "rainfall_mm_hr": 14.0,
+      "wind_kmph": 22.0,
+      "risk_level": "Low",
+      "disaster_type": "Rain",
+      "active": false
+    }
+  ],
+  "initial_orders": [
+    {
+      "id": "ORD-1001",
+      "requester": "Osmania General Hospital Trauma Wing",
+      "target_node": "H01",
+      "disaster_type": "Flood",
+      "supplies": {
+        "medical_kits": 100,
+        "water_bottles": 200,
+        "blankets": 50,
+        "food_packets": 0,
+        "rescue_equipment": 0
+      },
+      "medical_urgency_hint": 95,
+      "waiting_minutes": 18,
+      "notes": "Floodwater rising near ground wards; urgent medical supplies required."
+    },
+    {
+      "id": "ORD-1002",
+      "requester": "Amberpet Musi Relief Shelter",
+      "target_node": "S01",
+      "disaster_type": "Flood",
+      "supplies": {
+        "food_packets": 220,
+        "water_bottles": 400,
+        "blankets": 120,
+        "medical_kits": 25,
+        "rescue_equipment": 10
+      },
+      "medical_urgency_hint": 65,
+      "waiting_minutes": 25,
+      "notes": "Evacuated families arriving from Musi riverbank."
+    }
+  ]
+}
